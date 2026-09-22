@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled MQL binaries (optional, but keep source code tracked)
+# *.ex5
+# *.ex4
+
+# MetaEditor backup / temp files
+*.bak
+*.tmp
